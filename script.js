@@ -1,0 +1,1 @@
+console.log('Ted Photography loaded');
